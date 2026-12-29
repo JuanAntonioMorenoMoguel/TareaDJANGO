@@ -1,0 +1,6 @@
+Django>=4.2,<5.0
+djangorestframework>=3.14,<3.16
+drf-spectacular
+PyMySQL
+requests
+python-dotenv
